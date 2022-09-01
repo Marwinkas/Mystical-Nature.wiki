@@ -21,6 +21,11 @@ Getting Started:
 - In Botanical Ritual Table you can craft magical seeds!
 ![](https://imagizer.imageshack.com/img922/9483/iOsW3n.png)
 
+- Craft next tier essence:
+![](https://imagizer.imageshack.com/img923/594/twEBMt.png)
+
+- Craft resource from essence resource:
+![](https://imagizer.imageshack.com/img923/6553/ZSVg7q.png)
 
 - Essence Seed:
 ![](https://imagizer.imageshack.com/img922/9483/iOsW3n.png)
