@@ -30,11 +30,4 @@ Getting Started:
 - Essence Seed:
 ![](https://imagizer.imageshack.com/img922/9483/iOsW3n.png)
 
-
-- Iron Seed:
-![](https://imagizer.imageshack.com/img922/1786/ituWkA.png)
-
-
-- Diamond Seed:
-![](https://imagizer.imageshack.com/img923/6712/tFMFYp.png)
-
+- Next Page (Seeds Recipe)
