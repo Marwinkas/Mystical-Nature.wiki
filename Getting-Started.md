@@ -29,5 +29,3 @@ Getting Started:
 
 - Essence Seed:
 ![](https://imagizer.imageshack.com/img922/9483/iOsW3n.png)
-
-- Next Page (Seeds Recipe)
